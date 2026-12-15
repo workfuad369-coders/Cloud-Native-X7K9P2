@@ -3,8 +3,8 @@ import { defineAstroPaperConfig } from "./src/types/config";
 export default defineAstroPaperConfig({
   site: {
     url: "https://fuad-husnan-portfolio.vercel.app/",
-    title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
+    title: "Cloud Native X7K9P2",
+    description: "Community blog covering Kubernetes, serverless architecture, and cloud infrastructure tutorials.",
     author: "Dirge",
     profile: "https://fuad-husnan-portfolio.vercel.app/",
     ogImage: "default-og.jpg",
